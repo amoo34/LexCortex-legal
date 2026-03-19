@@ -110,7 +110,6 @@ All plans include a **30-day free trial**. No credit card required to start.
 - **Strict data isolation** — each workspace's data is architecturally separated. One firm's data cannot reach another.
 - **Full access control** — role-based permissions: admin, member, viewer, client (read-only)
 - **GDPR-aware** — data isolation, encrypted storage, full audit logging
-- **HIPAA-aware patterns** — no sensitive data in logs, encrypted at rest, strict access control
 - **SOC2-aligned** — audit trail exportable as compliance evidence
 
 ---
